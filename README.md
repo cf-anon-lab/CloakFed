@@ -8,6 +8,8 @@ This repository contains the **core implementation** of:
   - **P1**: conditional inference from per-bucket observable statistics.
   - **P2**: cross-round linkability of per-bucket observable statistics.
 
+Supplementary tables referenced by the paper (Table S1–S4) are under `supplementary/`.
+
 ## Install
 
 ```bash
